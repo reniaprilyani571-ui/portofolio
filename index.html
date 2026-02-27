@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio — Frontend Developer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- Nav -->
+  <nav id="navbar">
+    <a href="#hero" class="nav-logo">Reni<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <section id="hero">
+    <div class="hero-bg-line"></div>
+    <div class="hero-number">01</div>
+    <div class="hero-content">
+      <div class="hero-tag">Frontend Developer · Based in Jakarta</div>
+      <h1 class="hero-name">Reni<br><em>Apriliani</em></h1>
+      <p class="hero-title">Frontend Web Developer</p>
+      <p class="hero-desc">Saya membangun antarmuka web yang <em style="font-style:italic;color:var(--accent)">bersih, cepat, dan berkesan</em> — dengan kode yang rapi dan perhatian penuh pada detail.</p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">Lihat Karya →</a>
+        <a href="#contact" class="btn btn-outline">Mari Ngobrol</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-line"></div>
+      Scroll
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="section-header reveal">
+      <span class="section-num">02</span>
+      <h2 class="section-title">Tentang Saya</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="about-grid">
+      <div class="about-img-wrap reveal">
+        <div class="about-img-frame">
+          <!-- ✏️ GANTI src="foto-lo.jpg" dengan path foto kamu -->
+          <img src="ft.jpg" alt="Reni Apriliani"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+          />
+          <div class="about-placeholder" style="display:none;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+              <circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/>
+            </svg>
+            <span>Ganti src foto kamu</span>
+          </div>
+        </div>
+        <div class="about-img-accent"></div>
+      </div>
+      <div class="about-text reveal reveal-delay-1">
+        <h3>Crafting experiences<br>satu pixel at a time</h3>
+        <p>Halo! Saya Reni, seorang Frontend Developer dengan passion terhadap antarmuka web yang tidak hanya indah, tapi juga performa dan accessible.</p>
+        <p>Dengan pengalaman 3+ tahun di industri, saya telah berkolaborasi dengan startup dan agensi untuk membangun produk digital yang berdampak — dari landing page sederhana hingga aplikasi web yang kompleks.</p>
+        <p>Di luar coding, saya suka eksplorasi desain, nonton film, dan sesekali berbagi tulisan di Medium tentang web development.</p>
+        <div class="about-stats">
+          <div class="stat-item">
+            <div class="stat-num">3+</div>
+            <div class="stat-label">Tahun<br>Pengalaman</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">24</div>
+            <div class="stat-label">Proyek<br>Selesai</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">12</div>
+            <div class="stat-label">Klien<br>Puas</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <div class="section-header reveal">
+      <span class="section-num">03</span>
+      <h2 class="section-title">Skills & Tools</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-card reveal">
+        <div class="skill-icon">⬡</div>
+        <div class="skill-name">Core Web</div>
+        <div class="skill-tags">
+          <span class="skill-tag">HTML5</span>
+          <span class="skill-tag">CSS3</span>
+          <span class="skill-tag">JavaScript</span>
+          <span class="skill-tag">TypeScript</span>
+        </div>
+      </div>
+      <div class="skill-card reveal reveal-delay-1">
+        <div class="skill-icon">◈</div>
+        <div class="skill-name">Frameworks</div>
+        <div class="skill-tags">
+          <span class="skill-tag">React</span>
+          <span class="skill-tag">Next.js</span>
+          <span class="skill-tag">Vue</span>
+          <span class="skill-tag">Tailwind</span>
+        </div>
+      </div>
+      <div class="skill-card reveal reveal-delay-2">
+        <div class="skill-icon">◉</div>
+        <div class="skill-name">UI & Design</div>
+        <div class="skill-tags">
+          <span class="skill-tag">Figma</span>
+          <span class="skill-tag">Framer</span>
+          <span class="skill-tag">GSAP</span>
+          <span class="skill-tag">Motion</span>
+        </div>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-icon">◧</div>
+        <div class="skill-name">Toolchain</div>
+        <div class="skill-tags">
+          <span class="skill-tag">Git</span>
+          <span class="skill-tag">Vite</span>
+          <span class="skill-tag">Webpack</span>
+          <span class="skill-tag">Storybook</span>
+        </div>
+      </div>
+      <div class="skill-card reveal reveal-delay-1">
+        <div class="skill-icon">◫</div>
+        <div class="skill-name">Backend Basics</div>
+        <div class="skill-tags">
+          <span class="skill-tag">Node.js</span>
+          <span class="skill-tag">REST API</span>
+          <span class="skill-tag">Firebase</span>
+          <span class="skill-tag">Supabase</span>
+        </div>
+      </div>
+      <div class="skill-card reveal reveal-delay-2">
+        <div class="skill-icon">◌</div>
+        <div class="skill-name">Soft Skills</div>
+        <div class="skill-tags">
+          <span class="skill-tag">Problem Solving</span>
+          <span class="skill-tag">Kolaborasi</span>
+          <span class="skill-tag">Clean Code</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <div class="section-header reveal">
+      <span class="section-num">04</span>
+      <h2 class="section-title">Selected Works</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="projects-grid">
+      <div class="project-card featured reveal">
+        <div class="project-thumb">
+          <div class="project-thumb-inner" style="background: linear-gradient(135deg, #E8E8E4 0%, #D4C5A9 100%); font-size:3rem; color: #AEAEAD;">
+            Project Preview
+          </div>
+          <div class="project-thumb-overlay"></div>
+        </div>
+        <div class="project-body">
+          <div class="project-cat">Featured Project</div>
+          <h3 class="project-title">E-Commerce Platform Redesign</h3>
+          <p class="project-desc">Redesign total platform e-commerce untuk brand fashion lokal. Fokus pada konversi, mobile-first UX, dan performa halaman yang optimal. Hasil: bounce rate turun 40%, konversi naik 28%.</p>
+          <div class="project-stack">
+            <span class="stack-tag">Next.js</span>
+            <span class="stack-tag">TypeScript</span>
+            <span class="stack-tag">Tailwind</span>
+            <span class="stack-tag">Stripe</span>
+          </div>
+          <a href="#" class="project-link">Lihat Proyek ↗</a>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-thumb">
+          <div class="project-thumb-inner" style="background: #F0E8D8;">◈</div>
+          <div class="project-thumb-overlay"></div>
+        </div>
+        <div class="project-body">
+          <div class="project-cat">Web App</div>
+          <h3 class="project-title">Dashboard Analytics</h3>
+          <p class="project-desc">Real-time analytics dashboard dengan visualisasi data interaktif untuk SaaS startup.</p>
+          <div class="project-stack">
+            <span class="stack-tag">React</span>
+            <span class="stack-tag">D3.js</span>
+            <span class="stack-tag">Recharts</span>
+          </div>
+          <a href="#" class="project-link">Lihat Proyek ↗</a>
+        </div>
+      </div>
+
+      <div class="project-card reveal reveal-delay-1">
+        <div class="project-thumb">
+          <div class="project-thumb-inner" style="background: #E8EAF0;">◉</div>
+          <div class="project-thumb-overlay"></div>
+        </div>
+        <div class="project-body">
+          <div class="project-cat">Landing Page</div>
+          <h3 class="project-title">SaaS Product Landing</h3>
+          <p class="project-desc">High-converting landing page dengan animasi scroll-trigger dan A/B testing terintegrasi.</p>
+          <div class="project-stack">
+            <span class="stack-tag">HTML/CSS</span>
+            <span class="stack-tag">GSAP</span>
+            <span class="stack-tag">JS</span>
+          </div>
+          <a href="#" class="project-link">Lihat Proyek ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience">
+    <div class="section-header reveal">
+      <span class="section-num">05</span>
+      <h2 class="section-title">Pengalaman</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="exp-list">
+      <div class="exp-item reveal">
+        <div class="exp-year">2023 — Now</div>
+        <div>
+          <div class="exp-company">Digital Studio Co.</div>
+          <div class="exp-role">Senior Frontend Developer</div>
+          <p class="exp-desc">Lead pengembangan frontend untuk 5+ klien enterprise. Membangun design system dari nol, mentoring junior devs, dan berkolaborasi langsung dengan tim produk & desain.</p>
+        </div>
+      </div>
+      <div class="exp-item reveal">
+        <div class="exp-year">2022 — 2023</div>
+        <div>
+          <div class="exp-company">Startup XYZ</div>
+          <div class="exp-role">Frontend Developer</div>
+          <p class="exp-desc">Mengembangkan dan maintain aplikasi web React untuk platform edukasi dengan 50.000+ pengguna aktif. Mengoptimalkan performa hingga Lighthouse score 95+.</p>
+        </div>
+      </div>
+      <div class="exp-item reveal">
+        <div class="exp-year">2021 — 2022</div>
+        <div>
+          <div class="exp-company">Freelance</div>
+          <div class="exp-role">Web Developer</div>
+          <p class="exp-desc">Membangun website dan landing page untuk berbagai klien UMKM dan profesional. Fokus pada kecepatan delivery, kualitas kode, dan kepuasan klien.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="section-header reveal" style="justify-content:center; text-align:center; margin-bottom:48px;">
+      <span class="section-num">06</span>
+      <h2 class="section-title" style="color:var(--white)">Let's Connect</h2>
+    </div>
+    <p class="contact-tagline reveal">Ada proyek<br>menarik? <em>Yuk kerja<br>sama.</em></p>
+    <p class="contact-sub reveal">Saya selalu terbuka untuk peluang baru, kolaborasi, atau sekadar ngobrol tentang web development.</p>
+    <a href="mailto:hello@reniapriliani.dev" class="contact-email reveal">hello@reniapriliani.dev</a>
+    <div class="socials reveal">
+      <a href="#" class="social-link" title="GitHub">GH</a>
+      <a href="#" class="social-link" title="LinkedIn">LI</a>
+      <a href="#" class="social-link" title="Twitter">TW</a>
+      <a href="#" class="social-link" title="Dribbble">DR</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <span>© 2025 Reni Apriliani. All rights reserved.</span>
+    <span>Didesain & dibangun dengan ♥</span>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
